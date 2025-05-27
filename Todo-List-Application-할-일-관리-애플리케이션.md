@@ -20,3 +20,42 @@ React와 Vite를 기반으로 한 나만의 할 일 관리 애플리케이션입
 * 상태별 통계: 할 일, 진행 중, 완료 상태별 파이 차트
 * 우선순위별 분석: 우선순위별 할 일 분포 막대 차트
 * 마감일 설정 비율: 마감일 설정 여부 통계
+
+🎨 모던한 UI/UX
+* 다크 테마: 네온 디자인이 적용된 다크 테마
+* 트랜지션: 호버, 드래그, 전환 효과
+* 시각적 구분: 우선순위별 색상 구분 및 상태 표시
+
+🛠️ 기술 스택
+
+Frontend
+* React 18: 최신 React 기능 활용
+* Vite: 빠른 개발 서버 및 빌드 도구
+* CSS3: 커스텀 스타일링 및 애니메이션
+
+오픈 소스 라이브러리
+* react-beautiful-dnd: 드래그 앤 드롭 기능
+* recharts: 데이터 시각화 차트
+* axios: HTTP 클라이언트
+* nanoid: 고유 ID 생성
+
+개발 도구
+* ESLint: 코드 품질 관리
+* Vite: 모듈 번들러
+
+📁 프로젝트 구조
+
+src/
+├── components/
+│   ├── TodoList.jsx          # 메인 할 일 관리 컴포넌트
+│   ├── TodoList.css          # 할 일 목록 스타일
+│   ├── TodoStats.jsx         # 통계 시각화 컴포넌트
+│   ├── TodoStats.css         # 통계 차트 스타일
+│   ├── WeatherWidget.jsx     # 날씨 위젯 컴포넌트
+│   └── WeatherWidget.css     # 날씨 위젯 스타일
+├── App.jsx                   # 메인 앱 컴포넌트
+├── App.css                   # 전역 스타일
+├── main.jsx                  # 앱 진입점
+└── index.css                 # 기본 스타일
+
+🚀 시작하기
