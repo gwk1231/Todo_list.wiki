@@ -59,3 +59,67 @@ src/
 └── index.css                 # 기본 스타일
 
 🚀 시작하기
+
+필수 요구사항
+* Node.js 16.0 이상
+* npm 또는 yarn
+
+설치 및 실행
+
+ 1.저장소 클론
+   git clone <repository-url>
+   cd Todo_list
+
+ 2.의존성 설치
+   npm install
+ 
+ 3.개발 서버 실행
+   npm run dev
+ 
+ 4.브라우저에서 확인
+   http://localhost:5173
+
+빌드
+# 프로덕션 빌드
+npm run build
+
+# 빌드 결과 미리보기
+npm run preview
+
+🔧 환경 설정
+OpenWeatherMap API
+날씨 기능을 사용하려면 OpenWeatherMap API 키가 필요합니다:
+1.[OpenWeatherMap](https://openweathermap.org/api)에서 API 키 발급
+2.src/components/WeatherWidget.jsx의 API_KEY 상수 수정
+
+   const API_KEY = 'your-api-key-here';
+
+📱 사용법
+
+할 일 추가
+  1.상단 입력 필드에 할 일 내용 입력
+  2.마감일 선택 (선택사항)
+  3.우선순위 설정
+  4."추가" 버튼 클릭 또는 Enter 키 입력
+
+할 일 관리
+  * 이동: 카드를 드래그하여 다른 컬럼으로 이동
+  * 삭제: 각 카드의 "삭제" 버튼 클릭
+  * 자동 정렬: 마감일과 우선순위에 따라 자동 정렬
+
+통계 확인
+  * 할 일 목록 하단의 통계 섹션에서 다양한 차트 확인
+  * 상태별, 우선순위별, 마감일 설정 비율 등의 정보 제공
+
+🎨 디자인 특징
+
+색상 팔레트
+  * 배경: 다크 그라데이션 (#0f172a → #1e293b)
+  * 컨테이너: 슬레이트 계열 (#1e293b, #334155)
+  * 텍스트: 밝은 회색 (#f1f5f9, #cbd5e1)
+  * 액센트: 인디고/퍼플 계열 (#4f46e5, #6366f1)
+
+우선순위 색상
+  * 높음: 빨간색 (#ef4444)
+  * 중간: 주황색 (#f59e0b)
+  * 낮음: 초록색 (#10b981)
