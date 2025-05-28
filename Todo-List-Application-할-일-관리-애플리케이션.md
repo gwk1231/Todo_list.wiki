@@ -123,6 +123,3 @@ OpenWeatherMap API
   * 높음: 빨간색 (#ef4444)
   * 중간: 주황색 (#f59e0b)
   * 낮음: 초록색 (#10b981)
-
-📹 Demo
-[![Demo Video](https://img.youtube.com/vi/IRZ753tr4Qg/hqdefault.jpg)](https://youtu.be/IRZ753tr4Qg)
