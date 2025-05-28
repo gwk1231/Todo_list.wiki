@@ -125,4 +125,4 @@ OpenWeatherMap API
   * 낮음: 초록색 (#10b981)
 
 📹 Demo
-[![Demo Vedio](https://youtu.be/IRZ753tr4Qg)]
+[![Demo Video](https://img.youtube.com/vi/IRZ753tr4Qg/hqdefault.jpg)](https://youtu.be/IRZ753tr4Qg)
